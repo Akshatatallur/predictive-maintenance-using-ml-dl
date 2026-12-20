@@ -1,19 +1,22 @@
 # Predictive Maintenance Using Machine Learning and Deep Learning
 
 ## Project Overview
-Predictive maintenance is a data science application that uses machine sensor readings to estimate equipment degradation and predict its Remaining Useful Life (RUL).
+This project focuses on predicting equipment failure using machine learning and deep learning techniques.
 
-This project uses the NASA C-MAPSS Turbofan Engine Degradation Dataset to develop predictive models for estimating engine health.
+It uses the NASA C-MAPSS Turbofan Engine Degradation Dataset to estimate the Remaining Useful Life (RUL) of aircraft engines based on historical sensor readings.
 
 ## Business Problem
-Unexpected equipment failures can result in operational downtime, increased maintenance costs, and safety risks.
+Unexpected equipment failures can lead to operational downtime, increased maintenance costs, and safety risks.
 
-The objective is to use historical sensor readings to estimate when an engine may require maintenance.
+The objective is to analyze engine sensor data and build predictive models that help estimate when maintenance may be required.
 
 ## Dataset
-- Source: NASA C-MAPSS Turbofan Engine Degradation Dataset
-- Dataset subset: FD001
-- Data includes engine operating cycles, operating settings, and sensor measurements.
+- Dataset: NASA C-MAPSS Turbofan Engine Degradation
+- Subset: FD001
+- Features: Engine operating cycles, operating settings, and 21 sensor measurements
+- Target: Remaining Useful Life (RUL)
+
+Dataset source: https://zenodo.org/records/15346912
 
 ## Technologies Used
 - Python
@@ -26,11 +29,11 @@ The objective is to use historical sensor readings to estimate when an engine ma
 - Google Colab
 
 ## Project Workflow
-1. Data loading and understanding
+1. Data loading and exploration
 2. Data cleaning and preprocessing
-3. Exploratory Data Analysis
+3. Exploratory Data Analysis (EDA)
 4. Feature engineering
-5. Remaining Useful Life (RUL) calculation
+5. Remaining Useful Life calculation
 6. Machine Learning model development
 7. Deep Learning model development
 8. Model evaluation and comparison
@@ -41,12 +44,23 @@ The objective is to use historical sensor readings to estimate when an engine ma
 - Artificial Neural Network (ANN)
 - Long Short-Term Memory (LSTM)
 
-*Models and results will be updated as development progresses.*
-
 ## Evaluation Metrics
 - Mean Absolute Error (MAE)
 - Root Mean Squared Error (RMSE)
 - R-squared (R²)
+
+## Project Structure
+```text
+predictive-maintenance-using-ml-dl/
+│
+├── predictive_maintenance.ipynb
+├── README.md
+├── requirements.txt
+├── .gitignore
+├── data/
+├── models/
+└── reports/
+```
 
 ## Project Status
 In Progress
